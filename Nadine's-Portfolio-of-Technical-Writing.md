@@ -1,9 +1,12 @@
+
 # Practicing Technical Writing 
 ## Sub Title
 Write the content.
 
 | column 1 | column 2 | column 3 |
 --- | --- | --- | 
-| text 1 | text 2 | text 3 |  
+| text 1 | text 2 | text 3 | 
 
-![This is a connection circle](https://github.com/NadineAbuTreef/Practice-Nadine/commit/4f12c5f6f960e747d4754d27cacca4fe1ec9a07e)
+![Technical Writing Connections Circle](https://user-images.githubusercontent.com/108348296/176383084-6f1bfae1-4b31-4137-a5a9-e8684c5820c3.png)
+ 
+
